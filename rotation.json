@@ -1,150 +1,150 @@
 {
- "date": "2026-12-03",
- "spx_wave": 0.8,
- "spx_ch20": -0.0,
+ "date": "2026-12-08",
+ "spx_wave": 1.6,
+ "spx_ch20": 0.7,
  "sectors": [
   {
    "sector": "Energy",
    "n": 21,
-   "wave": -10.5,
-   "ch20": -10.9,
-   "ch60": -16.8,
-   "stage": "Still falling",
-   "flow": "wait",
-   "pct_bottom": 43,
+   "wave": -8.7,
+   "ch20": -5.0,
+   "ch60": -15.3,
+   "stage": "Falling",
+   "flow": "out",
+   "pct_bottom": 24,
    "pct_peak": 0,
-   "bottoms45": 5,
+   "bottoms45": 4,
    "peaks45": 0
   },
   {
    "sector": "Information Technology",
    "n": 72,
-   "wave": -3.9,
-   "ch20": -2.0,
-   "ch60": -2.4,
-   "stage": "Falling",
-   "flow": "out",
+   "wave": -3.3,
+   "ch20": 0.1,
+   "ch60": -1.4,
+   "stage": "Flat",
+   "flow": "hold",
+   "pct_bottom": 12,
+   "pct_peak": 10,
+   "bottoms45": 7,
+   "peaks45": 1
+  },
+  {
+   "sector": "Financials",
+   "n": 76,
+   "wave": 0.4,
+   "ch20": -1.8,
+   "ch60": -0.4,
+   "stage": "Flat",
+   "flow": "hold",
    "pct_bottom": 17,
-   "pct_peak": 8,
-   "bottoms45": 9,
-   "peaks45": 2
+   "pct_peak": 24,
+   "bottoms45": 1,
+   "peaks45": 1
   },
   {
    "sector": "Materials",
    "n": 24,
-   "wave": 0.2,
-   "ch20": -0.6,
-   "ch60": 1.1,
+   "wave": 1.3,
+   "ch20": 0.6,
+   "ch60": 3.8,
    "stage": "Flat",
    "flow": "hold",
    "pct_bottom": 21,
-   "pct_peak": 25,
-   "bottoms45": 2,
+   "pct_peak": 21,
+   "bottoms45": 3,
    "peaks45": 0
   },
   {
    "sector": "Real Estate",
    "n": 30,
-   "wave": 0.4,
+   "wave": 1.9,
    "ch20": 2.2,
-   "ch60": 6.4,
+   "ch60": 9.4,
    "stage": "Rising",
    "flow": "in",
    "pct_bottom": 7,
-   "pct_peak": 3,
+   "pct_peak": 7,
    "bottoms45": 0,
    "peaks45": 0
   },
   {
-   "sector": "Financials",
-   "n": 76,
-   "wave": 0.6,
-   "ch20": -1.1,
-   "ch60": -1.8,
-   "stage": "Flat",
-   "flow": "hold",
-   "pct_bottom": 16,
-   "pct_peak": 22,
-   "bottoms45": 2,
-   "peaks45": 1
-  },
-  {
    "sector": "Industrials",
    "n": 79,
-   "wave": 1.3,
-   "ch20": 3.0,
-   "ch60": 6.5,
+   "wave": 3.0,
+   "ch20": 4.5,
+   "ch60": 9.6,
    "stage": "Rising",
    "flow": "in",
    "pct_bottom": 8,
-   "pct_peak": 14,
+   "pct_peak": 20,
    "bottoms45": 3,
-   "peaks45": 0
+   "peaks45": 2
   },
   {
    "sector": "Communication Services",
    "n": 21,
-   "wave": 1.7,
-   "ch20": 6.7,
-   "ch60": 1.7,
+   "wave": 3.6,
+   "ch20": 7.3,
+   "ch60": 3.8,
    "stage": "Rising",
    "flow": "in",
-   "pct_bottom": 14,
-   "pct_peak": 14,
-   "bottoms45": 1,
+   "pct_bottom": 10,
+   "pct_peak": 24,
+   "bottoms45": 0,
    "peaks45": 1
   },
   {
    "sector": "Health Care",
    "n": 59,
-   "wave": 3.2,
-   "ch20": -4.7,
-   "ch60": -2.1,
+   "wave": 3.6,
+   "ch20": -4.4,
+   "ch60": 0.2,
    "stage": "Falling",
    "flow": "out",
-   "pct_bottom": 3,
-   "pct_peak": 12,
+   "pct_bottom": 2,
+   "pct_peak": 15,
    "bottoms45": 1,
    "peaks45": 1
   },
   {
    "sector": "Consumer Discretionary",
    "n": 47,
-   "wave": 4.2,
-   "ch20": 2.9,
-   "ch60": 8.3,
-   "stage": "Rising",
-   "flow": "in",
+   "wave": 4.6,
+   "ch20": 1.6,
+   "ch60": 10.1,
+   "stage": "Flat",
+   "flow": "hold",
    "pct_bottom": 6,
-   "pct_peak": 17,
+   "pct_peak": 15,
    "bottoms45": 1,
-   "peaks45": 1
+   "peaks45": 0
   },
   {
    "sector": "Utilities",
    "n": 31,
-   "wave": 4.7,
-   "ch20": 3.1,
-   "ch60": 16.7,
+   "wave": 5.3,
+   "ch20": 3.2,
+   "ch60": 19.0,
    "stage": "Rising",
    "flow": "in",
    "pct_bottom": 0,
-   "pct_peak": 6,
+   "pct_peak": 13,
    "bottoms45": 0,
    "peaks45": 0
   },
   {
    "sector": "Consumer Staples",
    "n": 32,
-   "wave": 4.8,
-   "ch20": 1.9,
-   "ch60": 5.7,
+   "wave": 5.7,
+   "ch20": 1.4,
+   "ch60": 8.0,
    "stage": "Flat",
    "flow": "hold",
    "pct_bottom": 3,
-   "pct_peak": 9,
+   "pct_peak": 22,
    "bottoms45": 1,
-   "peaks45": 1
+   "peaks45": 0
   }
  ],
  "indexes": [
@@ -174,13 +174,12 @@
   }
  ],
  "summary": [
-  "Mixed tape: a rotation rather than a market-wide move (market wave +0, +0 over 20 days).",
-  "Money should be going into: Real Estate, Industrials, Communication Services, Consumer Discretionary, Utilities.",
-  "Closest to a cycle low but still sinking: Energy. Wait for the turn; Energy has the most names with 4-5 bottom signs (5).",
-  "Money is leaving: Information Technology, Health Care.",
+  "Mixed tape: a rotation rather than a market-wide move (market wave +1, +0 over 20 days).",
+  "Money should be going into: Real Estate, Industrials, Communication Services, Utilities.",
+  "Money is leaving: Energy, Health Care.",
   "To trade it: buys come from the Bottoming sectors (none yet), with the most 4-5-sign names first; sells from Topping sectors. Falling means not yet."
  ],
- "brief": "A rotation, not a market-wide move. Nothing has turned yet; energy is closest to a cycle low but still sinking, so wait for the turn (energy has the most names showing bottom signs). Money is leaving tech, health care; real estate, industrials, comm services, discretionary, utilities is the one sector rising.",
+ "brief": "A rotation, not a market-wide move. Money should be flowing into real estate, industrials, comm services, utilities. Money is leaving energy, health care; real estate, industrials, comm services, utilities is the one sector rising.",
  "graded": [
   {
    "flow": "in",
@@ -191,11 +190,119 @@
    "hit": false
   },
   {
-   "flow": "in",
-   "hit": true
+   "flow": "out",
+   "hit": false
   },
   {
    "flow": "in",
+   "hit": false
+  },
+  {
+   "flow": "in",
+   "hit": false
+  },
+  {
+   "flow": "in",
+   "hit": false
+  },
+  {
+   "flow": "in",
+   "hit": false
+  },
+  {
+   "flow": "in",
+   "hit": false
+  },
+  {
+   "flow": "in",
+   "hit": false
+  },
+  {
+   "flow": "in",
+   "hit": false
+  },
+  {
+   "flow": "out",
+   "hit": false
+  },
+  {
+   "flow": "in",
+   "hit": false
+  },
+  {
+   "flow": "in",
+   "hit": false
+  },
+  {
+   "flow": "in",
+   "hit": false
+  },
+  {
+   "flow": "in",
+   "hit": false
+  },
+  {
+   "flow": "in",
+   "hit": false
+  },
+  {
+   "flow": "in",
+   "hit": false
+  },
+  {
+   "flow": "in",
+   "hit": false
+  },
+  {
+   "flow": "in",
+   "hit": false
+  },
+  {
+   "flow": "in",
+   "hit": false
+  },
+  {
+   "flow": "out",
+   "hit": false
+  },
+  {
+   "flow": "out",
+   "hit": false
+  },
+  {
+   "flow": "in",
+   "hit": false
+  },
+  {
+   "flow": "in",
+   "hit": false
+  },
+  {
+   "flow": "in",
+   "hit": false
+  },
+  {
+   "flow": "in",
+   "hit": false
+  },
+  {
+   "flow": "in",
+   "hit": false
+  },
+  {
+   "flow": "in",
+   "hit": false
+  },
+  {
+   "flow": "in",
+   "hit": false
+  },
+  {
+   "flow": "in",
+   "hit": false
+  },
+  {
+   "flow": "out",
    "hit": false
   },
   {
@@ -205,110 +312,6 @@
   {
    "flow": "in",
    "hit": true
-  },
-  {
-   "flow": "in",
-   "hit": false
-  },
-  {
-   "flow": "in",
-   "hit": false
-  },
-  {
-   "flow": "in",
-   "hit": false
-  },
-  {
-   "flow": "in",
-   "hit": false
-  },
-  {
-   "flow": "in",
-   "hit": false
-  },
-  {
-   "flow": "in",
-   "hit": false
-  },
-  {
-   "flow": "out",
-   "hit": false
-  },
-  {
-   "flow": "in",
-   "hit": false
-  },
-  {
-   "flow": "in",
-   "hit": false
-  },
-  {
-   "flow": "in",
-   "hit": false
-  },
-  {
-   "flow": "in",
-   "hit": false
-  },
-  {
-   "flow": "in",
-   "hit": false
-  },
-  {
-   "flow": "in",
-   "hit": false
-  },
-  {
-   "flow": "in",
-   "hit": false
-  },
-  {
-   "flow": "out",
-   "hit": false
-  },
-  {
-   "flow": "in",
-   "hit": false
-  },
-  {
-   "flow": "in",
-   "hit": false
-  },
-  {
-   "flow": "in",
-   "hit": false
-  },
-  {
-   "flow": "in",
-   "hit": false
-  },
-  {
-   "flow": "in",
-   "hit": false
-  },
-  {
-   "flow": "in",
-   "hit": false
-  },
-  {
-   "flow": "in",
-   "hit": false
-  },
-  {
-   "flow": "in",
-   "hit": false
-  },
-  {
-   "flow": "in",
-   "hit": false
-  },
-  {
-   "flow": "out",
-   "hit": true
-  },
-  {
-   "flow": "out",
-   "hit": false
   },
   {
    "flow": "in",
