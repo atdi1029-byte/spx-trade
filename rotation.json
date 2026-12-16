@@ -1,17 +1,17 @@
 {
- "date": "2026-12-08",
- "spx_wave": 1.6,
- "spx_ch20": 0.7,
+ "date": "2026-12-10",
+ "spx_wave": 1.0,
+ "spx_ch20": -0.4,
  "sectors": [
   {
    "sector": "Energy",
    "n": 21,
    "wave": -8.7,
-   "ch20": -5.0,
-   "ch60": -15.3,
+   "ch20": -2.7,
+   "ch60": -13.9,
    "stage": "Falling",
    "flow": "out",
-   "pct_bottom": 24,
+   "pct_bottom": 19,
    "pct_peak": 0,
    "bottoms45": 4,
    "peaks45": 0
@@ -19,132 +19,132 @@
   {
    "sector": "Information Technology",
    "n": 72,
-   "wave": -3.3,
-   "ch20": 0.1,
-   "ch60": -1.4,
+   "wave": -3.8,
+   "ch20": -0.1,
+   "ch60": -1.8,
    "stage": "Flat",
    "flow": "hold",
-   "pct_bottom": 12,
+   "pct_bottom": 15,
    "pct_peak": 10,
-   "bottoms45": 7,
+   "bottoms45": 9,
    "peaks45": 1
   },
   {
    "sector": "Financials",
    "n": 76,
-   "wave": 0.4,
-   "ch20": -1.8,
-   "ch60": -0.4,
-   "stage": "Flat",
-   "flow": "hold",
-   "pct_bottom": 17,
-   "pct_peak": 24,
+   "wave": -0.9,
+   "ch20": -3.9,
+   "ch60": -0.5,
+   "stage": "Falling",
+   "flow": "out",
+   "pct_bottom": 28,
+   "pct_peak": 20,
    "bottoms45": 1,
-   "peaks45": 1
+   "peaks45": 2
   },
   {
    "sector": "Materials",
    "n": 24,
-   "wave": 1.3,
-   "ch20": 0.6,
-   "ch60": 3.8,
+   "wave": 0.5,
+   "ch20": -0.3,
+   "ch60": 3.7,
    "stage": "Flat",
    "flow": "hold",
    "pct_bottom": 21,
    "pct_peak": 21,
-   "bottoms45": 3,
+   "bottoms45": 4,
    "peaks45": 0
   },
   {
    "sector": "Real Estate",
    "n": 30,
-   "wave": 1.9,
-   "ch20": 2.2,
-   "ch60": 9.4,
-   "stage": "Rising",
-   "flow": "in",
+   "wave": 1.6,
+   "ch20": 1.4,
+   "ch60": 10.1,
+   "stage": "Flat",
+   "flow": "hold",
    "pct_bottom": 7,
-   "pct_peak": 7,
+   "pct_peak": 3,
    "bottoms45": 0,
    "peaks45": 0
   },
   {
    "sector": "Industrials",
    "n": 79,
-   "wave": 3.0,
-   "ch20": 4.5,
-   "ch60": 9.6,
+   "wave": 2.7,
+   "ch20": 3.5,
+   "ch60": 10.3,
    "stage": "Rising",
    "flow": "in",
    "pct_bottom": 8,
-   "pct_peak": 20,
-   "bottoms45": 3,
-   "peaks45": 2
-  },
-  {
-   "sector": "Communication Services",
-   "n": 21,
-   "wave": 3.6,
-   "ch20": 7.3,
-   "ch60": 3.8,
-   "stage": "Rising",
-   "flow": "in",
-   "pct_bottom": 10,
-   "pct_peak": 24,
-   "bottoms45": 0,
-   "peaks45": 1
+   "pct_peak": 16,
+   "bottoms45": 4,
+   "peaks45": 0
   },
   {
    "sector": "Health Care",
    "n": 59,
-   "wave": 3.6,
-   "ch20": -4.4,
-   "ch60": 0.2,
+   "wave": 2.8,
+   "ch20": -5.5,
+   "ch60": -0.1,
    "stage": "Falling",
    "flow": "out",
    "pct_bottom": 2,
    "pct_peak": 15,
    "bottoms45": 1,
-   "peaks45": 1
+   "peaks45": 2
   },
   {
    "sector": "Consumer Discretionary",
    "n": 47,
-   "wave": 4.6,
-   "ch20": 1.6,
-   "ch60": 10.1,
+   "wave": 3.9,
+   "ch20": 0.1,
+   "ch60": 10.6,
    "stage": "Flat",
    "flow": "hold",
    "pct_bottom": 6,
-   "pct_peak": 15,
+   "pct_peak": 21,
    "bottoms45": 1,
    "peaks45": 0
   },
   {
    "sector": "Utilities",
    "n": 31,
-   "wave": 5.3,
-   "ch20": 3.2,
+   "wave": 4.1,
+   "ch20": 1.5,
    "ch60": 19.0,
-   "stage": "Rising",
-   "flow": "in",
+   "stage": "Flat",
+   "flow": "hold",
    "pct_bottom": 0,
-   "pct_peak": 13,
+   "pct_peak": 10,
    "bottoms45": 0,
    "peaks45": 0
   },
   {
+   "sector": "Communication Services",
+   "n": 21,
+   "wave": 4.2,
+   "ch20": 6.8,
+   "ch60": 4.5,
+   "stage": "Rising",
+   "flow": "in",
+   "pct_bottom": 10,
+   "pct_peak": 33,
+   "bottoms45": 0,
+   "peaks45": 1
+  },
+  {
    "sector": "Consumer Staples",
    "n": 32,
-   "wave": 5.7,
-   "ch20": 1.4,
-   "ch60": 8.0,
+   "wave": 5.1,
+   "ch20": -0.1,
+   "ch60": 8.2,
    "stage": "Flat",
    "flow": "hold",
    "pct_bottom": 3,
    "pct_peak": 22,
    "bottoms45": 1,
-   "peaks45": 0
+   "peaks45": 2
   }
  ],
  "indexes": [
@@ -175,52 +175,12 @@
  ],
  "summary": [
   "Mixed tape: a rotation rather than a market-wide move (market wave +1, +0 over 20 days).",
-  "Money should be going into: Real Estate, Industrials, Communication Services, Utilities.",
-  "Money is leaving: Energy, Health Care.",
+  "Money should be going into: Industrials, Communication Services.",
+  "Money is leaving: Energy, Financials, Health Care.",
   "To trade it: buys come from the Bottoming sectors (none yet), with the most 4-5-sign names first; sells from Topping sectors. Falling means not yet."
  ],
- "brief": "A rotation, not a market-wide move. Money should be flowing into real estate, industrials, comm services, utilities. Money is leaving energy, health care; real estate, industrials, comm services, utilities is the one sector rising.",
+ "brief": "A rotation, not a market-wide move. Money should be flowing into industrials, comm services. Money is leaving energy, financials, health care; industrials, comm services is the one sector rising.",
  "graded": [
-  {
-   "flow": "in",
-   "hit": false
-  },
-  {
-   "flow": "in",
-   "hit": false
-  },
-  {
-   "flow": "out",
-   "hit": false
-  },
-  {
-   "flow": "in",
-   "hit": false
-  },
-  {
-   "flow": "in",
-   "hit": false
-  },
-  {
-   "flow": "in",
-   "hit": false
-  },
-  {
-   "flow": "in",
-   "hit": false
-  },
-  {
-   "flow": "in",
-   "hit": false
-  },
-  {
-   "flow": "in",
-   "hit": false
-  },
-  {
-   "flow": "in",
-   "hit": false
-  },
   {
    "flow": "out",
    "hit": false
@@ -355,6 +315,14 @@
   },
   {
    "flow": "in",
+   "hit": true
+  },
+  {
+   "flow": "in",
+   "hit": false
+  },
+  {
+   "flow": "in",
    "hit": false
   },
   {
@@ -363,6 +331,26 @@
   },
   {
    "flow": "in",
+   "hit": false
+  },
+  {
+   "flow": "in",
+   "hit": false
+  },
+  {
+   "flow": "in",
+   "hit": false
+  },
+  {
+   "flow": "in",
+   "hit": false
+  },
+  {
+   "flow": "in",
+   "hit": false
+  },
+  {
+   "flow": "out",
    "hit": false
   },
   {
